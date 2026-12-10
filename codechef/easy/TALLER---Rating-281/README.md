@@ -49,7 +49,7 @@ A
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T15:00:15.268Z  
+**Submitted:** 2026-12-10T15:02:03.145Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -58,12 +58,13 @@ using namespace std;
 int main() {
 	// your code goes here
     int t,x,y;
+    cin>>t;
     for(int i=0;i<t;i++){
         cin>>x>>y;
         if(x>y){
-            cout<<x-y<<endl;
+            cout<<"A"<<endl;
         }else{
-            cout<<y-x<<endl;
+            cout<<"B"<<endl;
         }
     }
 }
