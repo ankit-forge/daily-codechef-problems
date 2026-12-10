@@ -49,7 +49,7 @@ A
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T15:02:03.145Z  
+**Submitted:** 2026-12-10T15:01:14.957Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -58,7 +58,6 @@ using namespace std;
 int main() {
 	// your code goes here
     int t,x,y;
-    cin>>t;
     for(int i=0;i<t;i++){
         cin>>x>>y;
         if(x>y){
