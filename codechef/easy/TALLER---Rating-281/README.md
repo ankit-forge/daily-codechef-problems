@@ -49,7 +49,7 @@ A
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T14:57:52.728Z  
+**Submitted:** 2026-12-10T15:00:15.268Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -57,11 +57,15 @@ using namespace std;
 
 int main() {
 	// your code goes here
-    int n,m;
-    cin>>n>>m;
-    int x,y;
-    cin>>x>>y;
-    cout<<(n*x)+(m*y)<<endl;
+    int t,x,y;
+    for(int i=0;i<t;i++){
+        cin>>x>>y;
+        if(x>y){
+            cout<<x-y<<endl;
+        }else{
+            cout<<y-x<<endl;
+        }
+    }
 }
 
 ```
