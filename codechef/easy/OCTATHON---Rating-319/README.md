@@ -78,7 +78,7 @@ Chefina took $6$ hours to complete the marathon. Thus, she gets a `BRONZE` medal
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T16:44:20.320Z  
+**Submitted:** 2026-12-11T16:43:57.575Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -90,7 +90,7 @@ int main() {
     cin>>x;
     if(x<3){
         cout<<"GOLD"<<endl;
-    }else if(x>=3 && x<6){
+    }else if(x>=3 || x<6){
         cout<<"SILVER"<<endl;
     }else if(x>=6){
         cout<<"BRONZE"<<endl;
